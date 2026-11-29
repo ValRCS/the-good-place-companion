@@ -38,3 +38,8 @@ Evaluating outcomes alone can overstate control; evaluating intention alone may 
 
 This entry does not describe plot events; applications are linked from episode records.
 
+
+
+## Additional distinction
+
+When a plan is implemented by someone else, distinguish intention, causal contribution and resulting benefits. Praise need not be a zero-sum allocation.

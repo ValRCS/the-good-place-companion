@@ -29,3 +29,8 @@ Can a score fairly reflect intentions, luck, resources and social circumstances?
 ## Use in the companion
 
 This page is deliberately **plot-spoiler-neutral** so that it can be linked from early episode notes. Individual episode files state whether a connection is explicitly made by the show, inferred by the editor, or supplied by outside scholarship. Retrieve episode connections by searching the `concepts` metadata arrays rather than adding future-episode story details here.
+
+
+## Additional distinction
+
+A classification threshold or institutional compromise does not establish a morally neutral character.

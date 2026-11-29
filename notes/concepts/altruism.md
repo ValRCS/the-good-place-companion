@@ -16,3 +16,8 @@ Concern for another person's welfare for that person's sake. Altruism need not e
 - [Moral motivation](moral-motivation.md)
 
 Plot-neutral editorial background.
+
+
+## Additional distinction
+
+Costly help may fulfill an existing obligation rather than exceed duty. See [supererogation](supererogation.md).

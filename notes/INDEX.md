@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 1, Episode 11**. These are research drafts, not the published website.
+> First-viewer safe through **Season 1, Episode 12**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -20,6 +20,8 @@
 
 - [S01E11 — What's My Motivation?](episodes/season-01/s01e11.md)
 
+- [S01E12 — Mindy St. Claire](episodes/season-01/s01e12.md)
+
 ## Character profiles
 
 [Eleanor](people/characters/eleanor-shellstrop.md) · [Chidi](people/characters/chidi-anagonye.md) · [Tahani](people/characters/tahani-al-jamil.md) · [Jason](people/characters/jason-mendoza.md) · [Michael](people/characters/michael.md) · [Janet](people/characters/janet.md) · [Trevor (E08)](people/characters/trevor.md) · [Other Eleanor (E08)](people/characters/real-eleanor-shellstrop.md) · [Bad Janet (E09)](people/characters/bad-janet.md)
@@ -27,6 +29,8 @@
 Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 
 [Shawn (E11)](people/characters/shawn.md).
+
+[Mindy St. Claire (E12)](people/characters/mindy-st-claire.md) · [Beadie (E12)](people/characters/beadie.md) · [Doug Shellstrop (E12)](people/characters/doug-shellstrop.md) · [Donna Shellstrop (E12)](people/characters/donna-shellstrop.md)
 
 ## Philosophers
 
@@ -43,6 +47,8 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Justice as fairness](concepts/justice-as-fairness.md) · [Veil of ignorance](concepts/veil-of-ignorance.md) · [Moral uncertainty](concepts/moral-uncertainty.md) · [Practical wisdom](concepts/practical-wisdom.md) · [Bounded rationality](concepts/bounded-rationality.md) · [Love and friendship](concepts/love-and-friendship.md)
 
 [Psychological egoism](concepts/psychological-egoism.md) · [Altruism](concepts/altruism.md) · [Motivational crowding out](concepts/motivational-crowding-out.md) · [Goodhart's law](concepts/goodharts-law.md) · [Personal identity](concepts/personal-identity.md)
+
+[Ethical egoism](concepts/egoism.md) · [Reciprocity](concepts/reciprocity.md) · [Supererogation](concepts/supererogation.md) · [Moral responsibility](concepts/moral-responsibility.md) · [Moral dilemmas](concepts/moral-dilemmas.md) · [Retributive justice](concepts/retributive-justice.md) · [Procedural justice](concepts/procedural-justice.md) · [Proportionality](concepts/proportionality.md) · [Coercion](concepts/coercion.md) · [Moral aggregation](concepts/moral-aggregation.md) · [Moral sentimentalism](concepts/moral-sentimentalism.md)
 
 ## Primary works
 
@@ -61,3 +67,6 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Episode 10 discussion](discussion-questions/s01e10.md) · [E10 sources](../research/bibliography/s01e10-sources.md) · [E10 verification](../research/verification/s01e10-claims.md).
 
 [Episode 11 discussion](discussion-questions/s01e11.md) · [E11 sources](../research/bibliography/s01e11-sources.md) · [E11 verification](../research/verification/s01e11-claims.md).
+
+
+[Episode 12 discussion](discussion-questions/s01e12.md) · [E12 sources](../research/bibliography/s01e12-sources.md) · [E12 verification](../research/verification/s01e12-claims.md).

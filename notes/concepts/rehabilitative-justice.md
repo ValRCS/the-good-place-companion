@@ -41,3 +41,8 @@ These aims can coexist, but they should not be conflated. A person can improve w
 
 Should genuine remorse and changed conduct affect punishment, reconciliation, both, or neither?
 
+
+
+## Additional distinction
+
+Reform and deserved punishment can coexist; proportionality and individual culpability remain important. See [retributive justice](retributive-justice.md).
