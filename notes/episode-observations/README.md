@@ -15,5 +15,6 @@ These notes log evidence, not episode recaps or lengthy transcripts. Use player-
 | [S01E09 observations](s01e09-observations.md) | [S01E09](../episodes/season-01/s01e09.md) |
 | [S01E10 observations](s01e10-observations.md) | [S01E10](../episodes/season-01/s01e10.md) |
 | [S01E12 observations](s01e12-observations.md) | [S01E12](../episodes/season-01/s01e12.md) |
+| [S01E13 observations](s01e13-observations.md) | [S01E13](../episodes/season-01/s01e13.md) |
 
-Each file is limited to its own episode, even though the entire research corpus has an overall S01E12 ceiling. Maintain brief paraphrases and precise links to concept/works records.
+Each file is limited to its own episode, even though the entire research corpus has an overall S01E13 ceiling. Maintain brief paraphrases and precise links to concept/works records.

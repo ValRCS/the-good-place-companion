@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 1, Episode 12**. These are research drafts, not the published website.
+> First-viewer safe through **Season 1, Episode 13**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -21,6 +21,8 @@
 - [S01E11 — What's My Motivation?](episodes/season-01/s01e11.md)
 
 - [S01E12 — Mindy St. Claire](episodes/season-01/s01e12.md)
+
+- [S01E13 — Michael's Gambit](episodes/season-01/s01e13.md) (critical finale spoilers)
 
 ## Character profiles
 
@@ -70,3 +72,9 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 
 
 [Episode 12 discussion](discussion-questions/s01e12.md) · [E12 sources](../research/bibliography/s01e12-sources.md) · [E12 verification](../research/verification/s01e12-claims.md).
+
+## Additional plot-neutral reference records
+
+[Jean-Paul Sartre](people/philosophers/jean-paul-sartre.md) · [Simone de Beauvoir](people/philosophers/simone-de-beauvoir.md) · [John Locke](people/philosophers/john-locke.md) · [No Exit](works/no-exit.md) · [Being and Nothingness](works/being-and-nothingness.md) · [Existentialism](concepts/existentialism.md) · [Bad faith and authenticity](concepts/bad-faith-and-authenticity.md) · [Autonomy and manipulation](concepts/autonomy-and-manipulation.md) · [Abductive reasoning](concepts/abductive-reasoning.md) · [Personal identity and memory](concepts/personal-identity-and-memory.md) · [Situationism and moral character](concepts/situationism-and-moral-character.md)
+
+[Episode 13 discussion](discussion-questions/s01e13.md) · [E13 sources](../research/bibliography/s01e13-sources.md) · [E13 verification](../research/verification/s01e13-claims.md).

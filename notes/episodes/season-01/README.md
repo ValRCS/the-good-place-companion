@@ -1,6 +1,6 @@
 # Season 1 — Episode research notes
 
-> **Current viewing boundary:** S01E12. These are first-pass, original recaps and linked philosophical investigations, not a finished published website.
+> **Current viewing boundary:** S01E13. These are first-pass, original recaps and linked philosophical investigations, not a finished published website.
 
 | Episode | Emphasis | Main ethical theme |
 | --- | --- | --- |
@@ -16,6 +16,7 @@
 | [S01E10 — Chidi's Choice](s01e10.md) | Choice, relationships, and Rawls | practical wisdom, justice as fairness |
 | [S01E11 — What's My Motivation?](s01e11.md) | Motives, incentives and authentic concern | moral motivation, altruism |
 | [S01E12 — Mindy St. Claire](s01e12.md) | Moral credit, loyalty and judgment | moral luck, responsibility, justice |
+| [S01E13 — Michael's Gambit](s01e13.md) | Season finale; critical spoilers protected | responsibility and moral understanding |
 
 [All notes](../../INDEX.md) · [Scene logs](../../episode-observations/README.md)
 

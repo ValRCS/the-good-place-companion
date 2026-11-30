@@ -14,3 +14,6 @@
 .compare-table thead th{background:#e8f3ee;color:var(--ink)}
 .compare-table tbody th{font-weight:720}
 .compare-table tbody tr:nth-child(even){background:#f7faf7}
+
+/* Native, default-closed episode disclosures; no hiding depends on JavaScript. */
+.spoiler-controls[hidden]{display:none!important}.spoiler-controls{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}.spoiler{border:1px solid currentColor;border-radius:.65rem;margin:1rem 0;overflow-wrap:anywhere}.spoiler summary{padding:1rem;cursor:pointer;font-weight:650}.spoiler summary:focus-visible,.spoiler-controls button:focus-visible,.table-scroll:focus-visible{outline:3px solid #b78a36;outline-offset:3px}.spoiler[open] summary{border-bottom:1px solid currentColor}.spoiler-content{padding:0 1rem 1rem}.table-scroll{overflow-x:auto;max-width:100%}.table-scroll table{border-collapse:collapse;min-width:40rem}.table-scroll th,.table-scroll td{padding:.65rem;text-align:left;vertical-align:top;border-bottom:1px solid currentColor}.spoiler input[type=range]{max-width:100%}.spoiler-controls button,#coop-reset{cursor:pointer;padding:.6rem .9rem;border:1px solid currentColor;border-radius:.4rem;font:inherit}.spoiler-controls button:disabled{opacity:.55;cursor:default}@media print{.spoiler:not([open]) .spoiler-content,.spoiler-controls{display:none!important}}

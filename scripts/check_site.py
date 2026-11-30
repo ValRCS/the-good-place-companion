@@ -18,9 +18,17 @@ class PageLinks(HTMLParser):
         self.has_main = False
         self.has_viewport = False
         self.has_description = False
+        self.critical_count = 0
+        self.critical_open = 0
+        self.has_noindex = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        if tag == "details" and "data-critical" in values:
+            self.critical_count += 1
+            self.critical_open += int("open" in values)
+        if tag == "meta" and values.get("name") == "robots" and "noindex" in (values.get("content") or ""):
+            self.has_noindex = True
         if tag == "h1":
             self.h1_count += 1
         if tag == "main" and values.get("id") == "main":
@@ -47,6 +55,9 @@ def check() -> int:
         parser = PageLinks()
         parser.feed(page.read_text(encoding="utf-8"))
         label = str(page.relative_to(DOCS))
+        if label == "seasons/season-01/episode-13.html":
+            if parser.critical_count != 8 or parser.critical_open or not parser.has_noindex:
+                errors.append(f"{label}: expected eight closed critical disclosures and noindex")
         if parser.h1_count != 1:
             errors.append(f"{label}: expected exactly one h1, got {parser.h1_count}")
         if not (parser.has_main and parser.has_viewport and parser.has_description):

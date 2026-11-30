@@ -8,4 +8,4 @@
 
 The old `philosophers/`, `books/` and `concepts/` directories have been retained as redirects to their canonical note categories rather than as locations for duplicate documents.
 
-**Public repository warning:** everything outside `docs/` remains publicly readable on GitHub. The maximum current story boundary is S01E06, including in file names, research notes and headings.
+**Public repository warning:** everything outside `docs/` remains publicly readable on GitHub. The maximum current story boundary is S01E13, including in file names, research notes and headings.

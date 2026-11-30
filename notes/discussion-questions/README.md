@@ -6,3 +6,5 @@ The episode notes themselves contain questions answerable after each episode. Lo
 - [S01E07–S01E09 thematic discussion](s01e07-s01e09.md)
 
 Any prompt must be answerable within its declared viewing boundary, without hinting at later revelations.
+
+- [Season 1 finale questions](s01e13.md) — critical finale spoilers.
