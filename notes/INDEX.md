@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 1, Episode 13**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 1 (combined Chapters 14–15)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -23,6 +23,10 @@
 - [S01E12 — Mindy St. Claire](episodes/season-01/s01e12.md)
 
 - [S01E13 — Michael's Gambit](episodes/season-01/s01e13.md) (critical finale spoilers)
+
+[Season 2 episode index](episodes/season-02/README.md)
+
+- [S02E01 — Everything Is Great!](episodes/season-02/s02e01.md) (combined premiere)
 
 ## Character profiles
 
