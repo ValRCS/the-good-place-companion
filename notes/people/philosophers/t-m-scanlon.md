@@ -35,3 +35,7 @@ The title of S01E06 matches his book, and the episode introduces contractualism.
 
 - [ ] Confirm any claimed name or title directly in the applicable episode and record a timestamp.
 - [ ] Check the exact edition/translation before inserting a quotation.
+
+## Further conceptual reading
+
+Distinguish reasonable rejection from actual consent. See [the work record](../../works/what-we-owe-to-each-other.md). Episode-specific evidence belongs in bounded episode notes.

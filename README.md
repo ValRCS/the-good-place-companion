@@ -75,3 +75,5 @@ Episode 12 adds moral luck, egoism and reciprocity, supererogation, justice and 
 Episode 13 completes Season 1 with eight default-closed protected sections, a full-season retrospective, Sartre and existentialism, reasoning, autonomy, identity, and a cooperative-resilience exercise. The finale page uses noindex as defense in depth; source files remain public.
 
 Season 2 follows combined streaming numbering: the first entry includes production chapters 14–15 (201–202). The premiere introduces separate chapter disclosure controls and interactive identity and autonomy exercises. No subsequent episodes are exposed.
+
+Seven plot-neutral library pages extend the premiere's philosophical context: extended cognition, testimony, Clark, Chalmers, Parfit, The Extended Mind and What We Owe to Each Other.

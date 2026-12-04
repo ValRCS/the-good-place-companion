@@ -25,3 +25,6 @@ Parfit's work questions the philosophical importance of some assumptions about i
 
 Interpretive background only.
 
+## Psychological continuity
+
+Distinguish direct connectedness, overlapping continuity, and numerical identity. See [SEP: Personal Identity](https://plato.stanford.edu/entries/identity-personal/).

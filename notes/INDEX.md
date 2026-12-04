@@ -82,3 +82,9 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Jean-Paul Sartre](people/philosophers/jean-paul-sartre.md) · [Simone de Beauvoir](people/philosophers/simone-de-beauvoir.md) · [John Locke](people/philosophers/john-locke.md) · [No Exit](works/no-exit.md) · [Being and Nothingness](works/being-and-nothingness.md) · [Existentialism](concepts/existentialism.md) · [Bad faith and authenticity](concepts/bad-faith-and-authenticity.md) · [Autonomy and manipulation](concepts/autonomy-and-manipulation.md) · [Abductive reasoning](concepts/abductive-reasoning.md) · [Personal identity and memory](concepts/personal-identity-and-memory.md) · [Situationism and moral character](concepts/situationism-and-moral-character.md)
 
 [Episode 13 discussion](discussion-questions/s01e13.md) · [E13 sources](../research/bibliography/s01e13-sources.md) · [E13 verification](../research/verification/s01e13-claims.md).
+
+## Season 2 additions
+
+[Extended cognition](concepts/extended-cognition.md) · [Epistemology of testimony](concepts/epistemology-of-testimony.md) · [Andy Clark](people/philosophers/andy-clark.md) · [The Extended Mind](works/the-extended-mind.md)
+
+[Premiere observations](episode-observations/s02e01-observations.md) · [Discussion](discussion-questions/s02e01.md)

@@ -30,3 +30,7 @@ The exact title is used for S01E06, which introduces contractualism. **Title cor
 
 - [ ] Check full edition / translation bibliographic details.
 - [ ] Distinguish explicit screen/book evidence from an editor's recommended reading.
+
+## Reading guide
+
+Distinguish reasonable rejection from preference aggregation. See [SEP: Contractualism](https://plato.stanford.edu/entries/contractualism/). Later narrative evidence belongs in bounded episode notes.

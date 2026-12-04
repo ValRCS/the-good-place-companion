@@ -25,3 +25,6 @@ Being able to explain a system's verbal and behavioral functions may not explain
 
 Editorial context only; no in-show reference is assumed.
 
+## Extended cognition
+
+With Andy Clark, Chalmers developed the extended mind argument. See [The Extended Mind](../../works/the-extended-mind.md). This is distinct from phenomenal consciousness.
