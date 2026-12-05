@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 1 (combined Chapters 14–15)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 2 (Chapter 16)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -27,6 +27,7 @@
 [Season 2 episode index](episodes/season-02/README.md)
 
 - [S02E01 — Everything Is Great!](episodes/season-02/s02e01.md) (combined premiere)
+- [S02E02 — Dance Dance Resolution](episodes/season-02/s02e02.md)
 
 ## Character profiles
 
@@ -88,3 +89,9 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Extended cognition](concepts/extended-cognition.md) · [Epistemology of testimony](concepts/epistemology-of-testimony.md) · [Andy Clark](people/philosophers/andy-clark.md) · [The Extended Mind](works/the-extended-mind.md)
 
 [Premiere observations](episode-observations/s02e01-observations.md) · [Discussion](discussion-questions/s02e01.md)
+
+## Chapter 16 additions
+
+[Falsification and scientific reasoning](concepts/falsification-and-scientific-reasoning.md) · [Cooperation and game theory](concepts/cooperation-and-game-theory.md) · [Epistemic injustice](concepts/epistemic-injustice.md) · [Practical intelligence and analogical reasoning](concepts/practical-intelligence-and-analogy.md) · [Love and personal identity](concepts/love-and-personal-identity.md) · [Privacy and informed consent](concepts/privacy-and-informed-consent.md)
+
+[Observations](episode-observations/s02e02-observations.md) · [Discussion](discussion-questions/s02e02.md) · [Sources](../research/bibliography/s02e02-sources.md) · [Claim audit](../research/verification/s02e02-claims.md)

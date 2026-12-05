@@ -1,0 +1,2 @@
+"use strict";
+(function(){const controls=document.getElementById("chapter16-controls");if(!controls)return;const sections=Array.from(document.querySelectorAll("details[data-critical]"));document.getElementById("chapter16-expand").addEventListener("click",()=>sections.forEach(x=>x.open=true));document.getElementById("chapter16-collapse").addEventListener("click",()=>sections.forEach(x=>x.open=false));controls.hidden=false;})();

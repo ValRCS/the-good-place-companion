@@ -91,8 +91,8 @@ def check() -> int:
         limit = data.get("spoiler_limit", "")
         if limit != "none" and ep_number(str(limit)) is None:
             errors.append(f"{path}: bad spoiler limit {limit}")
-        if ep_number(str(limit)) is not None and ep_number(str(limit)) > 201:
-            errors.append(f"{path}: exceeds current S02E01 combined-premiere viewing limit")
+        if ep_number(str(limit)) is not None and ep_number(str(limit)) > 202:
+            errors.append(f"{path}: exceeds current S02E02 Chapter 16 viewing limit")
         kind = data.get("type")
         if kind == "episode":
             if rid != path.stem or ep_number(str(rid)) is None or limit != rid:

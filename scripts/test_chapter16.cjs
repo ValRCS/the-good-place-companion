@@ -1,0 +1,14 @@
+"use strict";
+const assert=require("node:assert/strict");
+const {probabilities}=require("../docs/assets/js/reboot-experiment.js");
+const {payoff}=require("../docs/assets/js/cooperation-game.js");
+const {retained}=require("../docs/assets/js/identity-continuity.js");
+assert(Math.abs(probabilities(10,20).survive-Math.pow(.9,20))<1e-12);
+assert(Math.abs(probabilities(10,20).survive+probabilities(10,20).discover-1)<1e-12);
+assert.equal(probabilities(0,802).survive,1);
+assert.equal(probabilities(100,1).survive,0);
+assert.throws(()=>probabilities(101,20),RangeError);
+assert.throws(()=>probabilities(10,0),RangeError);
+assert.deepEqual(payoff("C","C"),[3,3]);assert.deepEqual(payoff("C","D"),[0,5]);assert.deepEqual(payoff("D","C"),[5,0]);assert.deepEqual(payoff("D","D"),[1,1]);
+assert.equal(retained([true,false,false,false,false,false,false]),6);assert.equal(retained(Array(7).fill(true)),0);assert.equal(retained(Array(7).fill(false)),7);
+console.log("Chapter 16 model tests passed.");

@@ -8,3 +8,6 @@ Concrete questions about spoken names, depicted books, philosophical accuracy, s
 Primary scene observations belong separately in [`notes/episode-observations/`](../../notes/episode-observations/README.md). Never replace a missing timestamp with a guess.
 
 - [Season 1 finale claims](s01e13-claims.md) — critical finale spoilers; visual checks remain open.
+
+- [Season 2 premiere claims](s02e01-claims.md)
+- [Chapter 16 claim audit](s02e02-claims.md) — direct audiovisual checks remain open.

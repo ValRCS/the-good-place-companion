@@ -20,3 +20,6 @@ jobs:
           python-version: '3.12'
       - name: Validate internal links and HTML page structure
         run: python scripts/check_site.py
+
+      - name: Test Chapter 16 interactive models
+        run: node scripts/test_chapter16.cjs
