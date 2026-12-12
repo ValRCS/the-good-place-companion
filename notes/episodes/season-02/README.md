@@ -5,3 +5,7 @@ The numbering follows combined streaming order. Entry 01 covers Chapters 14–15
 - [S02E01 — Everything Is Great!](s02e01.md) (double-length premiere; protected sections)
 
 - [S02E02 — Dance Dance Resolution](s02e02.md) (Chapter 16; protected sections)
+
+- [S02E03 — Team Cockroach](s02e03.md) (Chapter 17; protected sections)
+
+- [S02E04 — Existential Crisis](s02e04.md) (Chapter 18; protected sections)

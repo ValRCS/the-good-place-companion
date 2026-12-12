@@ -13,3 +13,7 @@ A diverse movement concerned with concrete existence, freedom, anxiety, responsi
 [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/existentialism/)
 
 Plot-neutral record; episode attributions belong in bounded episode notes.
+
+## Additional distinctions
+
+Kierkegaard explores anxiety and faith, Nietzsche critiques inherited values, Heidegger examines finitude, and Sartre and Beauvoir emphasize situated freedom and responsibility. Camus is associated with existentialism but rejected the label; his absurdism is not identical to Sartre's account. Anxiety can disclose vulnerability without yielding a complete moral theory.

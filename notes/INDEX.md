@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 2 (Chapter 16)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 4 (Chapter 18)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -28,6 +28,8 @@
 
 - [S02E01 — Everything Is Great!](episodes/season-02/s02e01.md) (combined premiere)
 - [S02E02 — Dance Dance Resolution](episodes/season-02/s02e02.md)
+- [S02E03 — Team Cockroach](episodes/season-02/s02e03.md)
+- [S02E04 — Existential Crisis](episodes/season-02/s02e04.md)
 
 ## Character profiles
 
@@ -95,3 +97,15 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Falsification and scientific reasoning](concepts/falsification-and-scientific-reasoning.md) · [Cooperation and game theory](concepts/cooperation-and-game-theory.md) · [Epistemic injustice](concepts/epistemic-injustice.md) · [Practical intelligence and analogical reasoning](concepts/practical-intelligence-and-analogy.md) · [Love and personal identity](concepts/love-and-personal-identity.md) · [Privacy and informed consent](concepts/privacy-and-informed-consent.md)
 
 [Observations](episode-observations/s02e02-observations.md) · [Discussion](discussion-questions/s02e02.md) · [Sources](../research/bibliography/s02e02-sources.md) · [Claim audit](../research/verification/s02e02-claims.md)
+
+## Chapters 17–18 additions
+
+- [Philosophy of death](concepts/philosophy-of-death.md)
+- [Care ethics](concepts/care-ethics.md)
+- [Todd May](people/philosophers/todd-may.md)
+- [Albert Camus](people/philosophers/albert-camus.md)
+- [Death (Todd May)](works/death.md)
+- [The Myth of Sisyphus](works/the-myth-of-sisyphus.md)
+
+- Chapter 17: [Observations](episode-observations/s02e03-observations.md) · [Discussion](discussion-questions/s02e03.md) · [Sources](../research/bibliography/s02e03-sources.md) · [Claim audit](../research/verification/s02e03-claims.md)
+- Chapter 18: [Observations](episode-observations/s02e04-observations.md) · [Discussion](discussion-questions/s02e04.md) · [Sources](../research/bibliography/s02e04-sources.md) · [Claim audit](../research/verification/s02e04-claims.md)

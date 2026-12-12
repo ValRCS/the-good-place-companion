@@ -24,3 +24,7 @@ Axelrod, The Evolution of Cooperation (1984).
 
 - [SEP — Game Theory](https://plato.stanford.edu/entries/game-theory/)
 - [SEP — Prisoner's Dilemma](https://plato.stanford.edu/entries/prisoner-dilemma/)
+
+## Additional distinctions
+
+Hobbes' Leviathan (1651) describes insecurity and the benefits of covenants backed by credible enforcement. Distinguish mutual advantage from moral justification: an alliance can be rational yet unfair to outsiders. Trust may require reliable conduct, vulnerability and accountability; a promise alone is not evidence of changed character. Scanlon's contractualism asks whether principles can be reasonably rejected, not merely whether agents benefit from a bargain.
