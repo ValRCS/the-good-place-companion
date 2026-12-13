@@ -10,3 +10,5 @@ Start with [early-episode research sources](s01e01-s01e06-sources.md).
 
 - [Season 2 premiere sources](s02e01-sources.md)
 - [Chapter 16 sources](s02e02-sources.md)
+
+- [Chapter 19 — Sources](s02e05-sources.md)

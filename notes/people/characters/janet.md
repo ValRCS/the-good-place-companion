@@ -34,3 +34,10 @@ An information source can help retrieve facts without settling what action ought
 - The character's introductory story facts should be checked directly against their first episode.
 - These ethical comparisons are editorial interpretations, not philosophical claims attributed to the character.
 - Do not extend this record into a cumulative biography; that would risk spoiling earlier episode links.
+
+<details>
+<summary>Post-viewing update — Chapter 19 spoilers</summary>
+
+Provides counselling after acknowledging a competence gap; confidentiality, boundaries and unexplained malfunctions matter. [Episode notes](../../episodes/season-02/s02e05.md).
+
+</details>

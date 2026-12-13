@@ -35,3 +35,10 @@ Chidi knows theoretical moral arguments; whether this makes practical decisions 
 - The character's introductory story facts should be checked directly against their first episode.
 - These ethical comparisons are editorial interpretations, not philosophical claims attributed to the character.
 - Do not extend this record into a cumulative biography; that would risk spoiling earlier episode links.
+
+<details>
+<summary>Post-viewing update — Chapter 19 spoilers</summary>
+
+Explains why philosophical reasoning is not an answer key; suffers the costs of imposed experiential learning. [Episode notes](../../episodes/season-02/s02e05.md).
+
+</details>

@@ -8,3 +8,5 @@ The episode notes themselves contain questions answerable after each episode. Lo
 Any prompt must be answerable within its declared viewing boundary, without hinting at later revelations.
 
 - [Season 1 finale questions](s01e13.md) — critical finale spoilers.
+
+- [Chapter 19 — Discussion](s02e05.md)

@@ -11,3 +11,5 @@ Primary scene observations belong separately in [`notes/episode-observations/`](
 
 - [Season 2 premiere claims](s02e01-claims.md)
 - [Chapter 16 claim audit](s02e02-claims.md) — direct audiovisual checks remain open.
+
+- [Chapter 19 — Claim audit](s02e05-claims.md)

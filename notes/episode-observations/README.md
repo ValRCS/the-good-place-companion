@@ -20,3 +20,5 @@ These notes log evidence, not episode recaps or lengthy transcripts. Use player-
 | [S02E02 observations](s02e02-observations.md) | [S02E02](../episodes/season-02/s02e02.md) |
 
 Each file is limited to its own episode, even though the entire research corpus has an overall S02E02 (Chapter 16) ceiling. Maintain brief paraphrases and precise links to concept/works records.
+
+- [Chapter 19 — Observations](s02e05-observations.md)

@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 4 (Chapter 18)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 5 (Chapter 19)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -30,6 +30,8 @@
 - [S02E02 — Dance Dance Resolution](episodes/season-02/s02e02.md)
 - [S02E03 — Team Cockroach](episodes/season-02/s02e03.md)
 - [S02E04 — Existential Crisis](episodes/season-02/s02e04.md)
+
+- [S02E05 — The Trolley Problem](episodes/season-02/s02e05.md)
 
 ## Character profiles
 
@@ -109,3 +111,18 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 
 - Chapter 17: [Observations](episode-observations/s02e03-observations.md) · [Discussion](discussion-questions/s02e03.md) · [Sources](../research/bibliography/s02e03-sources.md) · [Claim audit](../research/verification/s02e03-claims.md)
 - Chapter 18: [Observations](episode-observations/s02e04-observations.md) · [Discussion](discussion-questions/s02e04.md) · [Sources](../research/bibliography/s02e04-sources.md) · [Claim audit](../research/verification/s02e04-claims.md)
+
+## Chapter 19 additions
+
+- [Trolley problem](concepts/trolley-problem.md)
+- [Doctrine of double effect](concepts/doctrine-of-double-effect.md)
+- [Doing and allowing harm](concepts/doing-and-allowing-harm.md)
+- [Moral repair and apologies](concepts/moral-repair-and-apologies.md)
+- [Ethics of moral education](concepts/ethics-of-moral-education.md)
+- [Philippa Foot](people/philosophers/philippa-foot.md)
+- [Judith Jarvis Thomson](people/philosophers/judith-jarvis-thomson.md)
+- [Jeremy Bentham](people/philosophers/jeremy-bentham.md)
+- [The Problem of Abortion and the Doctrine of the Double Effect](works/the-problem-of-abortion-and-double-effect.md)
+- [The Trolley Problem (Thomson)](works/the-trolley-problem.md)
+
+[Observations](episode-observations/s02e05-observations.md) · [Discussion](discussion-questions/s02e05.md) · [Sources](../research/bibliography/s02e05-sources.md) · [Claim audit](../research/verification/s02e05-claims.md)

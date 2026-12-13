@@ -23,3 +23,5 @@ jobs:
 
       - name: Test Chapter 16 interactive models
         run: node scripts/test_chapter16.cjs
+      - name: Test Chapter 19 exercises
+        run: node scripts/test_chapter19.cjs

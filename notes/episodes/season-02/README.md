@@ -9,3 +9,5 @@ The numbering follows combined streaming order. Entry 01 covers Chapters 14–15
 - [S02E03 — Team Cockroach](s02e03.md) (Chapter 17; protected sections)
 
 - [S02E04 — Existential Crisis](s02e04.md) (Chapter 18; protected sections)
+
+- [S02E05 — The Trolley Problem](s02e05.md) (Chapter 19; protected sections)
