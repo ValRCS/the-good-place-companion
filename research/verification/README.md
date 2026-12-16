@@ -13,3 +13,5 @@ Primary scene observations belong separately in [`notes/episode-observations/`](
 - [Chapter 16 claim audit](s02e02-claims.md) — direct audiovisual checks remain open.
 
 - [Chapter 19 — Claim audit](s02e05-claims.md)
+
+- [Chapter 20](s02e06-claims.md)

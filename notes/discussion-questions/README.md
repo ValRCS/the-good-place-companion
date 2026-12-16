@@ -10,3 +10,5 @@ Any prompt must be answerable within its declared viewing boundary, without hint
 - [Season 1 finale questions](s01e13.md) — critical finale spoilers.
 
 - [Chapter 19 — Discussion](s02e05.md)
+
+- [Chapter 20](s02e06.md)

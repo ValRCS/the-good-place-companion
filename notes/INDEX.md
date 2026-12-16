@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 5 (Chapter 19)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 6 (Chapter 20)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -32,6 +32,8 @@
 - [S02E04 — Existential Crisis](episodes/season-02/s02e04.md)
 
 - [S02E05 — The Trolley Problem](episodes/season-02/s02e05.md)
+
+- [S02E06 — Janet and Michael](episodes/season-02/s02e06.md)
 
 ## Character profiles
 
@@ -126,3 +128,9 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 - [The Trolley Problem (Thomson)](works/the-trolley-problem.md)
 
 [Observations](episode-observations/s02e05-observations.md) · [Discussion](discussion-questions/s02e05.md) · [Sources](../research/bibliography/s02e05-sources.md) · [Claim audit](../research/verification/s02e05-claims.md)
+
+## Chapter 20 additions
+
+[AI moral status](concepts/ai-moral-status.md) · [Artificial consciousness](concepts/artificial-consciousness.md) · [Self-deception](concepts/self-deception.md) · [Ethics of creating beings](concepts/ethics-of-creating-beings.md)
+
+[Observations](episode-observations/s02e06-observations.md) · [Discussion](discussion-questions/s02e06.md) · [Sources](../research/bibliography/s02e06-sources.md) · [Claim audit](../research/verification/s02e06-claims.md) · [Chapter-bounded character profile](people/characters/derek.md)

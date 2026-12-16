@@ -43,3 +43,10 @@ Would a shutdown feature be ethically acceptable if an assistant programmed to p
 
 This record contains no plot facts. Episode-specific interpretations belong in bounded episode notes.
 
+
+## Related distinctions
+
+- [Artificial consciousness](artificial-consciousness.md)
+- [Ethics of creating beings](ethics-of-creating-beings.md)
+
+Moral patienthood and moral agency are distinct. Assess evidence, possible harm, reversibility, and costs to others rather than assigning a numerical moral-worth score.

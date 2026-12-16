@@ -4,11 +4,13 @@ on:
     paths:
       - 'docs/**'
       - 'scripts/check_site.py'
+      - 'scripts/test_chapter20.cjs'
       - '.github/workflows/check-site.yml'
   pull_request:
     paths:
       - 'docs/**'
       - 'scripts/check_site.py'
+      - 'scripts/test_chapter20.cjs'
       - '.github/workflows/check-site.yml'
 jobs:
   static-site:
@@ -25,3 +27,6 @@ jobs:
         run: node scripts/test_chapter16.cjs
       - name: Test Chapter 19 exercises
         run: node scripts/test_chapter19.cjs
+
+      - name: Test Chapter 20 exercises
+        run: node scripts/test_chapter20.cjs
