@@ -12,3 +12,5 @@ Any prompt must be answerable within its declared viewing boundary, without hint
 - [Chapter 19 — Discussion](s02e05.md)
 
 - [Chapter 20](s02e06.md)
+
+- [Chapter 21](s02e07.md)

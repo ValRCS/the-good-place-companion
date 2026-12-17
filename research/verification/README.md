@@ -15,3 +15,5 @@ Primary scene observations belong separately in [`notes/episode-observations/`](
 - [Chapter 19 — Claim audit](s02e05-claims.md)
 
 - [Chapter 20](s02e06-claims.md)
+
+- [Chapter 21](s02e07-claims.md)

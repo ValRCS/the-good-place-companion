@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 6 (Chapter 20)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 7 (Chapter 21)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -34,6 +34,8 @@
 - [S02E05 — The Trolley Problem](episodes/season-02/s02e05.md)
 
 - [S02E06 — Janet and Michael](episodes/season-02/s02e06.md)
+
+- [S02E07 — Derek](episodes/season-02/s02e07.md)
 
 ## Character profiles
 
@@ -134,3 +136,9 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [AI moral status](concepts/ai-moral-status.md) · [Artificial consciousness](concepts/artificial-consciousness.md) · [Self-deception](concepts/self-deception.md) · [Ethics of creating beings](concepts/ethics-of-creating-beings.md)
 
 [Observations](episode-observations/s02e06-observations.md) · [Discussion](discussion-questions/s02e06.md) · [Sources](../research/bibliography/s02e06-sources.md) · [Claim audit](../research/verification/s02e06-claims.md) · [Chapter-bounded character profile](people/characters/derek.md)
+
+## Chapter 21 additions
+
+[Aquinas](people/philosophers/thomas-aquinas.md) · [Summa Theologiae](works/summa-theologiae.md) · [Double effect](concepts/doctrine-of-double-effect.md)
+
+[Observations](episode-observations/s02e07-observations.md) · [Discussion](discussion-questions/s02e07.md) · [Sources](../research/bibliography/s02e07-sources.md) · [Claim audit](../research/verification/s02e07-claims.md)

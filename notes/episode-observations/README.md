@@ -24,3 +24,5 @@ Each file is limited to its own episode, even though the entire research corpus 
 - [Chapter 19 — Observations](s02e05-observations.md)
 
 - [Chapter 20](s02e06-observations.md)
+
+- [Chapter 21](s02e07-observations.md)
