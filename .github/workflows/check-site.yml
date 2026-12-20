@@ -6,6 +6,7 @@ on:
       - 'scripts/check_site.py'
       - 'scripts/test_chapter20.cjs'
       - 'scripts/test_chapter21.cjs'
+      - 'scripts/test_chapters22_23.cjs'
       - '.github/workflows/check-site.yml'
   pull_request:
     paths:
@@ -13,6 +14,7 @@ on:
       - 'scripts/check_site.py'
       - 'scripts/test_chapter20.cjs'
       - 'scripts/test_chapter21.cjs'
+      - 'scripts/test_chapters22_23.cjs'
       - '.github/workflows/check-site.yml'
 jobs:
   static-site:
@@ -35,3 +37,6 @@ jobs:
 
       - name: Test Chapter 21 exercises
         run: node scripts/test_chapter21.cjs
+
+      - name: Test Chapters 22–23 exercises
+        run: node scripts/test_chapters22_23.cjs

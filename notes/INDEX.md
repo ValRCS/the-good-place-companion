@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 7 (Chapter 21)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 9 (Chapter 23)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -36,6 +36,8 @@
 - [S02E06 — Janet and Michael](episodes/season-02/s02e06.md)
 
 - [S02E07 — Derek](episodes/season-02/s02e07.md)
+- [S02E08 — Leap to Faith](episodes/season-02/s02e08.md)
+- [S02E09 — Best Self](episodes/season-02/s02e09.md)
 
 ## Character profiles
 
@@ -142,3 +144,11 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 [Aquinas](people/philosophers/thomas-aquinas.md) · [Summa Theologiae](works/summa-theologiae.md) · [Double effect](concepts/doctrine-of-double-effect.md)
 
 [Observations](episode-observations/s02e07-observations.md) · [Discussion](discussion-questions/s02e07.md) · [Sources](../research/bibliography/s02e07-sources.md) · [Claim audit](../research/verification/s02e07-claims.md)
+
+## Chapters 22–23 additions
+
+[Interpersonal trust](concepts/interpersonal-trust.md) · [Ethics of belief](concepts/ethics-of-belief.md) · [Moral perfectionism](concepts/moral-perfectionism.md) · [Epistemic humility](concepts/epistemic-humility.md)
+
+Chapter 22: [Observations](episode-observations/s02e08-observations.md) · [Discussion](discussion-questions/s02e08.md) · [Sources](../research/bibliography/s02e08-sources.md) · [Claim audit](../research/verification/s02e08-claims.md)
+
+Chapter 23: [Observations](episode-observations/s02e09-observations.md) · [Discussion](discussion-questions/s02e09.md) · [Sources](../research/bibliography/s02e09-sources.md) · [Claim audit](../research/verification/s02e09-claims.md)

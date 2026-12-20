@@ -19,10 +19,13 @@ These notes log evidence, not episode recaps or lengthy transcripts. Use player-
 | [S02E01 observations](s02e01-observations.md) | [S02E01](../episodes/season-02/s02e01.md) |
 | [S02E02 observations](s02e02-observations.md) | [S02E02](../episodes/season-02/s02e02.md) |
 
-Each file is limited to its own episode, even though the entire research corpus has an overall S02E02 (Chapter 16) ceiling. Maintain brief paraphrases and precise links to concept/works records.
+Each file is limited to its own episode, even though the entire research corpus has an overall S02E09 (Chapter 23) ceiling. Maintain brief paraphrases and precise links to concept/works records.
 
 - [Chapter 19 — Observations](s02e05-observations.md)
 
 - [Chapter 20](s02e06-observations.md)
 
 - [Chapter 21](s02e07-observations.md)
+
+- [Chapter 22](s02e08-observations.md)
+- [Chapter 23](s02e09-observations.md)
