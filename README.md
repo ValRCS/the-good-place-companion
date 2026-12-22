@@ -5,7 +5,7 @@ An independent, unofficial, spoiler-conscious companion to *The Good Place*, com
 - **Repository:** https://github.com/ValRCS/the-good-place-companion
 - **Intended website:** https://valrcs.github.io/the-good-place-companion/
 
-**Status (2026-12-20):** Season 1 episodes 1–13 have complete public HTML companion articles, including a separate Episode 7–9 synthesis page marked for viewing through Episode 9. Season 2 has public companions for the double-length premiere (Chapters 14–15) and Chapters 16–23; Seasons 3–4 remain spoiler-free placeholders. GitHub Pages deployment must still be checked separately from the source files.
+**Status (2026-12-23):** Season 1 episodes 1–13 have complete public HTML companion articles, including a separate Episode 7–9 synthesis page marked for viewing through Episode 9. Season 2 has public companions for the double-length premiere (Chapters 14–15) and Chapters 16–24; Seasons 3–4 remain spoiler-free placeholders. GitHub Pages deployment must still be checked separately from the source files.
 
 ## The essential rule
 
@@ -63,7 +63,7 @@ This is an unofficial educational and critical-commentary project. *The Good Pla
 
 ## First thirteen episodes: research corpus and publication
 
-Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S02E09 (Chapter 23).** Published HTML episode companions extend through **S02E09**, with an additional, separately spoiler-labeled synthesis for E07–E09. All thirteen episode notes remain canonical research records on the public repository. Some scene-level timestamps and on-screen reference details still await direct verification.
+Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S02E10 (Chapter 24).** Published HTML episode companions extend through **S02E10**, with an additional, separately spoiler-labeled synthesis for E07–E09. All thirteen episode notes remain canonical research records on the public repository. Some scene-level timestamps and on-screen reference details still await direct verification.
 
 Episode 10 adds five plot-neutral reference pages covering Rawls, his major book, justice as fairness, moral decision-making, and love and friendship. The fairness page includes a local JavaScript demonstration.
 
@@ -89,3 +89,5 @@ Chapter 20 adds three interactive exercises on artificial moral status, diagnosi
 Chapter 21 adds the double-effect laboratory, new plot-neutral Aquinas and Summa Theologiae references, and reuses the Chapter 19–20 library. Textual source audit included; direct audiovisual verification pending.
 
 Chapters 22–23 add trust, ethics of belief, moral perfectionism and epistemic humility, with two interactive exercises and textual source audits. Direct audiovisual verification remains pending.
+
+Chapter 24 adds moral particularism, a comparative treatment of Kantian protective deception and voluntary assumption of costs, and three unscored exercises. The existing supererogation and trolley references are extended. The chapter follows streaming episode 10 (broadcast episode 11).

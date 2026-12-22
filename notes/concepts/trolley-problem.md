@@ -15,3 +15,7 @@ Foot's 1967 driver case compares unavoidable harm to five with harm to one. Thom
 - [SEP](https://plato.stanford.edu/entries/doing-allowing/)
 
 Plot-neutral record; episode attributions belong in bounded episode notes.
+
+## Voluntary assumption of cost
+
+Adding an option in which an agent bears a burden voluntarily changes the stipulated alternatives. This does not resolve the original switch or bridge case. Compare [supererogation](supererogation.md).

@@ -42,3 +42,11 @@ Chidi knows theoretical moral arguments; whether this makes practical decisions 
 Explains why philosophical reasoning is not an answer key; suffers the costs of imposed experiential learning. [Episode notes](../../episodes/season-02/s02e05.md).
 
 </details>
+
+
+<details>
+<summary>Post-viewing update — Chapter 24 spoilers</summary>
+
+His commitment to honesty is tested under coercive circumstances; Eleanor's contextual reasoning challenges his initial absolutism. [Episode notes](../../episodes/season-02/s02e10.md).
+
+</details>

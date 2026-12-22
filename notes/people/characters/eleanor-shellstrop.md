@@ -42,3 +42,11 @@ Eleanor has a strong instinct for self-preservation and considerable difficulty 
 Recognizes mistreatment and advocates for Chidi. [Episode notes](../../episodes/season-02/s02e05.md).
 
 </details>
+
+
+<details>
+<summary>Post-viewing update — Chapter 24 spoilers</summary>
+
+Introduces Dancy's moral particularism from independent study, reversing the teacher–student relationship. [Episode notes](../../episodes/season-02/s02e10.md).
+
+</details>

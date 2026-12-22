@@ -18,3 +18,6 @@ The numbering follows combined streaming order. Entry 01 covers Chapters 14–15
 
 - [S02E08 — Leap to Faith](s02e08.md) (Chapter 22; also listed as Leap into Faith)
 - [S02E09 — Best Self](s02e09.md) (Chapter 23)
+
+
+- [S02E10 — Rhonda, Diana, Jake, and Trent](s02e10.md) (Chapter 24; protected sections)

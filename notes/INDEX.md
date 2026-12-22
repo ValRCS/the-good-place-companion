@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 9 (Chapter 23)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 10 (Chapter 24)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -38,6 +38,7 @@
 - [S02E07 — Derek](episodes/season-02/s02e07.md)
 - [S02E08 — Leap to Faith](episodes/season-02/s02e08.md)
 - [S02E09 — Best Self](episodes/season-02/s02e09.md)
+- [S02E10 — Rhonda, Diana, Jake, and Trent](episodes/season-02/s02e10.md)
 
 ## Character profiles
 
@@ -152,3 +153,8 @@ Additional first-appearance profile: [Uzo (E10)](people/characters/uzo.md).
 Chapter 22: [Observations](episode-observations/s02e08-observations.md) · [Discussion](discussion-questions/s02e08.md) · [Sources](../research/bibliography/s02e08-sources.md) · [Claim audit](../research/verification/s02e08-claims.md)
 
 Chapter 23: [Observations](episode-observations/s02e09-observations.md) · [Discussion](discussion-questions/s02e09.md) · [Sources](../research/bibliography/s02e09-sources.md) · [Claim audit](../research/verification/s02e09-claims.md)
+
+
+## Chapter 24 additions
+
+[Moral particularism](concepts/moral-particularism.md) · [Jonathan Dancy](people/philosophers/jonathan-dancy.md) · [J. O. Urmson](people/philosophers/j-o-urmson.md) · [Observations](episode-observations/s02e10-observations.md) · [Discussion](discussion-questions/s02e10.md) · [Sources](../research/bibliography/s02e10-sources.md) · [Claim audit](../research/verification/s02e10-claims.md)

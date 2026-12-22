@@ -1,0 +1,15 @@
+const assert = require("node:assert/strict");
+const { response, comparisons, responses, attach } = require("../docs/assets/js/particularism-lab.js");
+assert.deepEqual(Object.keys(responses.deception), ["truth", "lie", "evade", "context"]);
+assert.deepEqual(Object.keys(responses.duty), ["forbidden", "permissible", "obligatory", "supererogatory"]);
+for (const [group, items] of Object.entries(responses)) for (const value of Object.keys(items)) assert.ok(response(group, value).length > 30);
+assert.notEqual(response("comparison", "classic"), response("comparison", "portal"));
+assert.equal(comparisons.portal[2], "Give Eleanor the pin");
+assert.equal(response("duty", "bad"), undefined);
+const nodes = {};
+const input = {checked: true, dataset: {choice: "comparison"}, value: "portal", addEventListener(_, handler) { this.handler = handler; }};
+attach({querySelectorAll: () => [input], querySelector: key => nodes[key] ??= {}});
+input.handler();
+assert.equal(nodes["[data-comparison-right]"].textContent, "Give Eleanor the pin");
+assert.equal(nodes['[data-feedback="comparison"]'].textContent, response("comparison", "portal"));
+console.log("Chapter 24 exercise checks passed.");

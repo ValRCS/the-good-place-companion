@@ -30,3 +30,7 @@ Could a duty to be truthful or to respect another person still bind when dishone
 ## Use in the companion
 
 This page is deliberately **plot-spoiler-neutral** so that it can be linked from early episode notes. Individual episode files state whether a connection is explicitly made by the show, inferred by the editor, or supplied by outside scholarship. Retrieve episode connections by searching the `concepts` metadata arrays rather than adding future-episode story details here.
+
+## Truthfulness under coercion
+
+Kant's [1797 essay](https://doi.org/10.1017/CBO9780511813306.014) responds to Constant's challenge about protective deception. Contemporary Kantians disagree about the scope of his argument; deontology need not entail exceptionless prohibitions. Compare [moral particularism](moral-particularism.md).

@@ -41,3 +41,11 @@ His explanations supply a fictional moral scoring framework and raise questions 
 Confuses knowledge of points with ethics, repeats harmful habits and attempts repair. [Episode notes](../../episodes/season-02/s02e05.md).
 
 </details>
+
+
+<details>
+<summary>Post-viewing update — Chapter 24 spoilers</summary>
+
+Accepts the burden of remaining behind rather than taking the last escape opportunity. Whether this exceeds duty or repairs earlier wrongdoing remains open. [Episode notes](../../episodes/season-02/s02e10.md).
+
+</details>
