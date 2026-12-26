@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 10 (Chapter 24)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 2, Episode 12 (Chapter 26)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -39,6 +39,8 @@
 - [S02E08 — Leap to Faith](episodes/season-02/s02e08.md)
 - [S02E09 — Best Self](episodes/season-02/s02e09.md)
 - [S02E10 — Rhonda, Diana, Jake, and Trent](episodes/season-02/s02e10.md)
+- Chapter 25 notes are not yet published.
+- [S02E12 — Somewhere Else](episodes/season-02/s02e12.md)
 
 ## Character profiles
 
@@ -158,3 +160,7 @@ Chapter 23: [Observations](episode-observations/s02e09-observations.md) · [Disc
 ## Chapter 24 additions
 
 [Moral particularism](concepts/moral-particularism.md) · [Jonathan Dancy](people/philosophers/jonathan-dancy.md) · [J. O. Urmson](people/philosophers/j-o-urmson.md) · [Observations](episode-observations/s02e10-observations.md) · [Discussion](discussion-questions/s02e10.md) · [Sources](../research/bibliography/s02e10-sources.md) · [Claim audit](../research/verification/s02e10-claims.md)
+
+## Chapter 26 additions
+
+[Observations](episode-observations/s02e12-observations.md) · [Discussion](discussion-questions/s02e12.md) · [Sources](../research/bibliography/s02e12-sources.md) · [Claim audit](../research/verification/s02e12-claims.md)

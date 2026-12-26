@@ -63,7 +63,7 @@ This is an unofficial educational and critical-commentary project. *The Good Pla
 
 ## First thirteen episodes: research corpus and publication
 
-Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S02E10 (Chapter 24).** Published HTML episode companions extend through **S02E10**, with an additional, separately spoiler-labeled synthesis for E07–E09. All thirteen episode notes remain canonical research records on the public repository. Some scene-level timestamps and on-screen reference details still await direct verification.
+Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S02E12 (Chapter 26).** Published HTML episode companions extend through **S02E12**, with Chapter 25 not yet published, with an additional, separately spoiler-labeled synthesis for E07–E09. All thirteen episode notes remain canonical research records on the public repository. Some scene-level timestamps and on-screen reference details still await direct verification.
 
 Episode 10 adds five plot-neutral reference pages covering Rawls, his major book, justice as fairness, moral decision-making, and love and friendship. The fairness page includes a local JavaScript demonstration.
 
@@ -91,3 +91,5 @@ Chapter 21 adds the double-effect laboratory, new plot-neutral Aquinas and Summa
 Chapters 22–23 add trust, ethics of belief, moral perfectionism and epistemic humility, with two interactive exercises and textual source audits. Direct audiovisual verification remains pending.
 
 Chapter 24 adds moral particularism, a comparative treatment of Kantian protective deception and voluntary assumption of costs, and three unscored exercises. The existing supererogation and trolley references are extended. The chapter follows streaming episode 10 (broadcast episode 11).
+
+Chapter 26, “Somewhere Else,” revisits Scanlon, moral motivation and moral growth through Eleanor’s second chance. Chapter 25 remains a gap in the current published episode sequence.
