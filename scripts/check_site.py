@@ -87,6 +87,9 @@ def check() -> int:
         if label == "seasons/season-02/episode-10.html":
             if parser.critical_count != 10 or parser.critical_open or not parser.has_noindex:
                 errors.append(f"{label}: expected ten closed critical disclosures and noindex")
+        if label == "seasons/season-02/episode-11.html":
+            if parser.critical_count != 9 or parser.critical_open or not parser.has_noindex:
+                errors.append(f"{label}: expected nine closed critical disclosures and noindex")
         if label == "seasons/season-02/episode-12.html":
             if parser.critical_count != 11 or parser.critical_open or not parser.has_noindex:
                 errors.append(f"{label}: expected eleven closed critical disclosures and noindex")

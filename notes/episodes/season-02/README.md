@@ -22,4 +22,5 @@ The numbering follows combined streaming order. Entry 01 covers Chapters 14–15
 
 - [S02E10 — Rhonda, Diana, Jake, and Trent](s02e10.md) (Chapter 24; protected sections)
 
-- [S02E12 — Somewhere Else](s02e12.md) (Chapter 26; protected sections). Chapter 25 notes are not yet published.
+- [S02E11 — The Burrito](s02e11.md) (Chapter 25; protected sections)
+- [S02E12 — Somewhere Else](s02e12.md) (Chapter 26; protected sections).

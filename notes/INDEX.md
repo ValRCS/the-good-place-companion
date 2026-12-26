@@ -39,7 +39,7 @@
 - [S02E08 — Leap to Faith](episodes/season-02/s02e08.md)
 - [S02E09 — Best Self](episodes/season-02/s02e09.md)
 - [S02E10 — Rhonda, Diana, Jake, and Trent](episodes/season-02/s02e10.md)
-- Chapter 25 notes are not yet published.
+- [S02E11 — The Burrito](episodes/season-02/s02e11.md)
 - [S02E12 — Somewhere Else](episodes/season-02/s02e12.md)
 
 ## Character profiles
@@ -160,6 +160,10 @@ Chapter 23: [Observations](episode-observations/s02e09-observations.md) · [Disc
 ## Chapter 24 additions
 
 [Moral particularism](concepts/moral-particularism.md) · [Jonathan Dancy](people/philosophers/jonathan-dancy.md) · [J. O. Urmson](people/philosophers/j-o-urmson.md) · [Observations](episode-observations/s02e10-observations.md) · [Discussion](discussion-questions/s02e10.md) · [Sources](../research/bibliography/s02e10-sources.md) · [Claim audit](../research/verification/s02e10-claims.md)
+
+## Chapter 25 additions
+
+[Episode](episodes/season-02/s02e11.md) · [Observations](episode-observations/s02e11-observations.md) · [Discussion](discussion-questions/s02e11.md) · [Sources](../research/bibliography/s02e11-sources.md) · [Claim audit](../research/verification/s02e11-claims.md)
 
 ## Chapter 26 additions
 
