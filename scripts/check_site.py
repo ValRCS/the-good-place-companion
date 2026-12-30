@@ -48,6 +48,12 @@ class PageLinks(HTMLParser):
 def check() -> int:
     errors: list[str] = []
     pages = sorted(DOCS.rglob("*.html"))
+    # The premiere is split into two independently protected viewing boundaries.
+    season_three = {f"seasons/season-03/episode-{i:02}.html": count
+                    for i, count in enumerate((5, 4, 7, 7, 7, 8), start=1)}
+    for label in season_three:
+        if not (DOCS / label).is_file():
+            errors.append(f"{label}: missing Season 3 companion")
     if not pages:
         print("No HTML pages found in docs/", file=sys.stderr)
         return 1
@@ -93,6 +99,10 @@ def check() -> int:
         if label == "seasons/season-02/episode-12.html":
             if parser.critical_count != 11 or parser.critical_open or not parser.has_noindex:
                 errors.append(f"{label}: expected eleven closed critical disclosures and noindex")
+        if label in season_three:
+            expected = season_three[label]
+            if parser.critical_count != expected or parser.critical_open or not parser.has_noindex:
+                errors.append(f"{label}: expected {expected} closed critical disclosures and noindex")
         if parser.h1_count != 1:
             errors.append(f"{label}: expected exactly one h1, got {parser.h1_count}")
         if not (parser.has_main and parser.has_viewport and parser.has_description):

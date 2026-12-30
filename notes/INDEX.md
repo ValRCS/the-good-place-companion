@@ -1,6 +1,6 @@
 # Notes index
 
-> First-viewer safe through **Season 2, Episode 12 (Chapter 26)**. These are research drafts, not the published website.
+> First-viewer safe through **Season 3, Episode 6 (Chapter 32)**. These are research drafts, not the published website.
 
 ## Episodes
 
@@ -41,6 +41,17 @@
 - [S02E10 — Rhonda, Diana, Jake, and Trent](episodes/season-02/s02e10.md)
 - [S02E11 — The Burrito](episodes/season-02/s02e11.md)
 - [S02E12 — Somewhere Else](episodes/season-02/s02e12.md)
+
+[Season 3 episode index](episodes/season-03/README.md)
+
+- [S03E01 · Chapter 27 — Everything Is Bonzer! · Part 1](episodes/season-03/s03e01.md)
+- [S03E02 · Chapter 28 — Everything Is Bonzer! · Part 2](episodes/season-03/s03e02.md)
+- [S03E03 · Chapter 29 — The Brainy Bunch](episodes/season-03/s03e03.md)
+- [S03E04 · Chapter 30 — The Snowplow](episodes/season-03/s03e04.md)
+- [S03E05 · Chapter 31 — Jeremy Bearimy](episodes/season-03/s03e05.md)
+- [S03E06 · Chapter 32 — The Ballad of Donkey Doug](episodes/season-03/s03e06.md)
+
+[Simone Garnett](people/characters/simone-garnett.md) · [Donkey Doug](people/characters/donkey-doug.md) · [Friedrich Nietzsche](people/philosophers/friedrich-nietzsche.md) · [The Gay Science](works/the-gay-science.md) · [Nihilism](concepts/nihilism.md)
 
 ## Character profiles
 

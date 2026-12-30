@@ -5,7 +5,7 @@ An independent, unofficial, spoiler-conscious companion to *The Good Place*, com
 - **Repository:** https://github.com/ValRCS/the-good-place-companion
 - **Intended website:** https://valrcs.github.io/the-good-place-companion/
 
-**Status (2026-12-23):** Season 1 episodes 1–13 have complete public HTML companion articles, including a separate Episode 7–9 synthesis page marked for viewing through Episode 9. Season 2 has public companions for the double-length premiere (Chapters 14–15) and Chapters 16–24; Seasons 3–4 remain spoiler-free placeholders. GitHub Pages deployment must still be checked separately from the source files.
+**Status (2026-12-30)** — Seasons 1 and 2 are complete. [Season 3](docs/seasons/season-03/index.html) covers Episodes 1–6 (Chapters 27–32), counting the premiere as two parts. Season 4 remains a placeholder.
 
 ## The essential rule
 
@@ -61,9 +61,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [spoiler policy](docs/guide/spoilers.htm
 
 This is an unofficial educational and critical-commentary project. *The Good Place* and related marks and characters belong to their respective rights holders. Prefer original summaries and analysis to reproduced dialogue or images. No blanket reuse license for the repository has yet been selected.
 
-## First thirteen episodes: research corpus and publication
+## Research corpus and publication
 
-Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S02E12 (Chapter 26).** Published HTML episode companions extend through **S02E12**, with an additional, separately spoiler-labeled synthesis for E07–E09. All thirteen episode notes remain canonical research records on the public repository. Some scene-level timestamps and on-screen reference details still await direct verification.
+Start with the [Markdown notes index](notes/INDEX.md) or [Season 1 episode index](notes/episodes/season-01/README.md). The notes are the canonical research source; the GitHub Pages site remains a separate curated publication. **Maximum current narrative boundary in research notes: S03E06 (Chapter 32).** Published HTML episode companions extend through **S03E06**, with an additional, separately spoiler-labeled synthesis for E07–E09. The [Season 3 notes](notes/episodes/season-03/README.md) follow the split premiere numbering. Some scene-level timestamps and on-screen reference details still await direct verification.
 
 Episode 10 adds five plot-neutral reference pages covering Rawls, his major book, justice as fairness, moral decision-making, and love and friendship. The fairness page includes a local JavaScript demonstration.
 
@@ -74,7 +74,7 @@ Episode 12 adds moral luck, egoism and reciprocity, supererogation, justice and 
 
 Episode 13 completes Season 1 with eight default-closed protected sections, a full-season retrospective, Sartre and existentialism, reasoning, autonomy, identity, and a cooperative-resilience exercise. The finale page uses noindex as defense in depth; source files remain public.
 
-Season 2 follows combined streaming numbering: the first entry includes production chapters 14–15 (201–202). The premiere introduces separate chapter disclosure controls and interactive identity and autonomy exercises. No subsequent episodes are exposed.
+Season 2 follows combined streaming numbering: the first entry includes production chapters 14–15 (201–202). The premiere introduces separate chapter disclosure controls and interactive identity and autonomy exercises.
 
 Seven plot-neutral library pages extend the premiere's philosophical context: extended cognition, testimony, Clark, Chalmers, Parfit, The Extended Mind and What We Owe to Each Other.
 
@@ -93,3 +93,5 @@ Chapters 22–23 add trust, ethics of belief, moral perfectionism and epistemic 
 Chapter 24 adds moral particularism, a comparative treatment of Kantian protective deception and voluntary assumption of costs, and three unscored exercises. The existing supererogation and trolley references are extended. The chapter follows streaming episode 10 (broadcast episode 11).
 
 Chapter 25 examines moral assessment, friendship and practical judgment, with two unscored exercises. Chapter 26, “Somewhere Else,” revisits Scanlon, moral motivation and moral growth through Eleanor’s second chance.
+
+Season 3 uses a separate page for each chapter. Each new article includes a choice exercise with native HTML disclosures, source links and discussion questions. The [Nietzsche guide](docs/philosophy/philosophers/friedrich-nietzsche.html) is plot-neutral. Scene checks use textual sources. Exact audiovisual timings remain pending.
